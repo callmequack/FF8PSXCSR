@@ -102,6 +102,7 @@ I heavily used ChatGPT for the mass reading and validating of files/scripts/SHAs
 - **MikeDoesAudio**, for being so willing to help even with limited time
 - **Meteor62**, for testing and helping
 - **ElRuinel**, for testing emu stability
+- **TiredPleb**, for testing MacOS stability
 
 I want to thanks again **Seifer and myst6re**, without their work, this couldn't have been possible!
 
