@@ -20,7 +20,8 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 
 # Installation:
 
-- Download the .exe and run
+- Download the .zip and unpack
+- Run FF8_CSR_1.69a_FinalDisc_Patcher.exe
 - Select your unmodified game Disk 
 - Select Output direction for the new modified version  
 - Press Apply Patch
