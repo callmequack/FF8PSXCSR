@@ -43,6 +43,7 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 - Softlock fixed in bchtl1a (After Fujin and Raijin Fight inside Hotel): Restored original director script
   - Manually adjusted textboxes and animations
   - Big discrepancy versus PC, Editable in the future
+  - Field doesn't end instantly after 2nd fight, Current behaviour includes some animations and textboxes not present in PC CSR
 
 
 - No Softlock: Eyes on Me Skip in glcock1 / glcock3: Text box not visible
