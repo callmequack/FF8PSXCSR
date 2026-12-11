@@ -1,4 +1,4 @@
-# FF8 PSX CSR
+# FF8 PSX CSR (NTSC-U)
 
 Patcher and Port for Final Fantasy 8 images, specifically for Emulator.
 
@@ -6,7 +6,7 @@ Cutscene Remover mod for the Final Fantasy VIII .bins. The mod was made specific
 
 Original version from PC ported into PSX.
 
-**This modification doesn't provide game files, users should provide their own.**
+**This modification doesn't provide game files, users should provide their own. (NTSC-U)**
 
 Special Thanks to [Seifer, Original creator of the entire CSR PC ver.](https://github.com/Dzoiver/FF8CSR)
 
@@ -58,9 +58,15 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 # Testing
 
 - I tested in DuckStation 0.1-6915-g5a185654 (Personally 0 crashes)
+  - Execution mode: Recompiler (Fastest)
   - Async Readahead: 8 sectors
   - Read Speedup: 3x (6x speed)
   - Seek Speedup: Infinite/Instantaneous
+  - Direct3D 11
+  - Disk 1 Serial: SLUS-00892
+  - Disk 2 Serial: SLUS-00908
+  - Disk 3 Serial: SLUS-00909
+  - Disk 4 Serial: SLUS-00910
 
 **Be wary of potential crashes in other Emulator versions**
 
