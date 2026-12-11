@@ -1,0 +1,9 @@
+Third-party code notice
+-----------------------
+The Python qt-lzs-compatible compressor/decompressor in lzs.py is based on the
+myst6re/qt-lzs implementation and is distributed under GPL-3.0. The complete
+GPL-3.0 license text is included in GPL-3.0.txt.
+
+All FF8 CSR payloads in the bundled .ff8psxcsr archive are source data supplied
+for this user's requested personal field-port workflow. This package does not
+include original game BIN images.

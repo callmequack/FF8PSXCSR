@@ -1,0 +1,69 @@
+{
+  "tool": "FF8 CSR 1.69a Final-Disc Patcher v3.1 four-disc package",
+  "disc_number": 4,
+  "disc_label": "USA PSX Disc 4",
+  "payload_profile": {
+    "name": "Original CSR 1.69a payload",
+    "version": "1.0.1",
+    "filename": "FF8_CSR_1.69a_PSX_Field_Port_v1.0.1_OriginalCSR.ff8psxcsr",
+    "sha256": "02a29557ffb85531b2d6fcc4c13b4f112aef9ce50cc88c77c1a011460ee35d94",
+    "delta_sha256_reference_field": "csr_source_archive_sha256",
+    "original_payload_preserved_verbatim": true,
+    "legacy_manifest_manual_jsm_merge_exceptions": [
+      "cwwood1",
+      "cwwood3",
+      "cwwood4",
+      "dosea_2",
+      "emlobby1",
+      "emlobby2",
+      "rgcock3"
+    ],
+    "historical_manifest_exceptions_active_for_disc4_output": false
+  },
+  "delta": {
+    "filename": "FF8_Disc4_CSR_1.69a_OriginalCSR_IncludeHeld.ff8delta",
+    "sha256": "9a5d02d9fad1c2c8f587f8290bbfdfe4b9cd8e597c4f8bff688974cf70d3ccd0",
+    "original_v2_2_includeheld_delta_preserved_verbatim": true,
+    "source_size": 694475040,
+    "source_sha256": "141038cd43f795755ab390af72821b153412c4f8d7a72e92942400046f083eaa",
+    "target_size": 694475040,
+    "target_sha256": "0763d01eaccdc287a8b94f552c37b3c5251789047ecba9d4873a4589a0f2908c",
+    "changed_sector_count": 332,
+    "csr_jsm_replacements": 45,
+    "csr_msd_replacements": 4,
+    "held_fields_included": true,
+    "held_fields_present_on_disc": [
+      "cwwood1",
+      "cwwood3",
+      "cwwood4",
+      "rgcock3"
+    ]
+  },
+  "supplied_final_disc_image": {
+    "archive_filename": "FF8_Disc4_CSR_1.69a.7z",
+    "archive_size": 449316677,
+    "archive_sha256": "a7bc9f2b05f13387fa2b61d61e09d3a4cd241bfbd53fceb1ad6a1b60629a3977",
+    "bin_filename": "FF8_Disc4_CSR_1.69a.bin",
+    "bin_size": 694475040,
+    "bin_sha256": "0763d01eaccdc287a8b94f552c37b3c5251789047ecba9d4873a4589a0f2908c",
+    "sha256_matches_original_csr_includeheld_delta_target": true
+  },
+  "validation": {
+    "archive_readable": true,
+    "bin_extracted_successfully": true,
+    "bin_size_matches_expected_output": true,
+    "bin_sha256_matches_delta_output_sha256": true,
+    "delta_format_valid": true,
+    "delta_csr_source_archive_sha256_matches_included_original_payload": true,
+    "disc4_uses_original_payload_profile_not_reconciled_disc1_3_profile": true,
+    "all_available_disc4_held_fields_included": true
+  },
+  "notes": [
+    "The supplied Disc 4 image is unchanged from the original CSR Disc 4 IncludeHeld target.",
+    "Disc 4 is therefore paired only with the original v1.0.1 CSR payload archive.",
+    "The four held-field payloads physically present on Disc 4 are included by the prebuilt delta.",
+    "The reconciled v1.1.0 final-disc payload is used only for Discs 1, 2 and 3.",
+    "This confirms the supplied target image identity; the original retail Disc 4 source BIN was not supplied, so retail-source-to-output application was not run in this build environment.",
+    "The original payload manifest retains historical exception metadata; the IncludeHeld delta applies all four held fields present on Disc 4, so none of those available fields are omitted from this output."
+  ]
+}

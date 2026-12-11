@@ -1,0 +1,61 @@
+FF8 CSR PATCHER — SECURITY AND RELEASE NOTES
+Application metadata: FF8 Community / Version 1.0
+Patcher payload and delta logic: v3.1 four-disc release
+=====================================================
+
+WHY THE PACKAGING CHANGED
+-------------------------
+The earlier build kit created a PyInstaller OneFile executable. OneFile mode
+unpacks its bundled runtime and resources into a temporary directory when it
+starts. That can resemble self-extracting/packed software to some heuristic
+scanners.
+
+This build kit instead uses PyInstaller OneDir:
+- The EXE and runtime files remain together in a visible application folder.
+- UPX is disabled in both the spec file and build command.
+- No code obfuscation, stealth behavior, or packer is added.
+- The patcher logic, payload selection, disc deltas, and SHA-256 validation
+  are carried forward unchanged from the supplied v3.1 package.
+
+PREVIOUS VIRUSTOTAL OBSERVATIONS
+--------------------------------
+The previous submitted executable was reported with four vendor detections
+in the screenshot supplied by the release owner:
+- DeepInstinct: MALICIOUS
+- Microsoft: Trojan:Win32/Wacatac.B!ml
+- SecureAge: Malicious
+- Tamiza: ML:Win64/Generic.T5
+
+These are recorded as observations, not adjudicated false positives. The
+new OneDir package has a different file layout and new hashes. It must be
+built on Windows and submitted to VirusTotal again before public release.
+Do not assume the previous or new verdict is conclusive solely from a count
+of detections. Review vendor labels, behavior reports, and provenance.
+
+PUBLISHER METADATA
+------------------
+CompanyName: FF8 Community
+ProductName: FF8 CSR Patcher
+FileVersion: 1.0
+ProductVersion: 1.0
+OriginalFilename: FF8_CSR_1.69a_FinalDisc_Patcher.exe
+
+These strings are descriptive PE version information. They do not
+cryptographically establish publisher identity. Authenticode signing requires
+a legitimate code-signing certificate and a separate signing step.
+
+RECOMMENDED RELEASE CHECKLIST
+-----------------------------
+1. Build on a clean, supported Windows 10/11 x64 machine.
+2. Inspect the built folder and run the app in a clean Windows test account
+   or virtual machine.
+3. Test each disc path with authorized untouched source BINs, and verify
+   generated output hashes.
+4. Create a fresh VirusTotal submission for the new EXE (new hash).
+5. If detections remain, submit the exact file to the affected vendors for
+   review; do not modify the binary to evade scanners.
+6. If the file is changed after scanning, scan the final file again.
+7. Publish the entire ZIP folder and its SHA256SUMS.txt together.
+
+The build kit does not contain a precompiled EXE because Windows PE
+executables should be built on Windows using the included build script.

@@ -1,0 +1,84 @@
+FF8 CSR 1.69a — FOUR-DISC FINAL-DISC PATCHER v3.1 AUDIT
+=====================================================
+
+SCOPE
+-----
+Disc 1–3 use the reconciled v1.1.0 payload archive derived from final user
+images. Disc 4 uses the original CSR v1.0.1 payload archive and original
+IncludeHeld delta because the user confirmed Disc 4 was not manually changed.
+
+PAYLOAD ARCHIVES
+----------------
+Discs 1–3 reconciled payload:
+  File: FF8_CSR_1.69a_PSX_Field_Port_v1.1.0_FinalDisc.ff8psxcsr
+  SHA-256: 7c15da1549ad2b97cfaa2337d27c7d950802cd948b866cd6c0e6a2cc4a44bb09
+  Version: 1.1.0
+  Manifest payload variants: 418
+  Excluded fields: 0
+
+Disc 4 original payload:
+  File: FF8_CSR_1.69a_PSX_Field_Port_v1.0.1_OriginalCSR.ff8psxcsr
+  SHA-256: 02a29557ffb85531b2d6fcc4c13b4f112aef9ce50cc88c77c1a011460ee35d94
+  Version: 1.0.1
+  Matches Disc 4 delta csr_source_archive_sha256: True
+  Original archive preserved byte-for-byte from v2.2.
+
+MANUAL FINAL-IMAGE DIFFERENCES PRESERVED ON DISCS 1–3
+-----------------------------------------------------
+Disc 1: bggate_5.msd, bghoke_2.msd, bgmon_5.jsm, glclub1.jsm
+Disc 2: bchtl1a.jsm
+Disc 3: rgcock1.jsm, sscont1.jsm
+Four field names have disc-specific variants in the v1.1.0 payload:
+bggate_5.msd, bghoke_2.msd, bgmon_5.jsm, glclub1.jsm.
+The previous seven field-name exclusions were cleared from v1.1.0.
+
+DISC 4 RECONCILIATION
+---------------------
+Uploaded archive: FF8_Disc4_CSR_1.69a.7z
+Archive size: 449,316,677 bytes
+Archive SHA-256: a7bc9f2b05f13387fa2b61d61e09d3a4cd241bfbd53fceb1ad6a1b60629a3977
+Extracted BIN: FF8_Disc4_CSR_1.69a.bin
+BIN size: 694,475,040 bytes
+BIN SHA-256: 0763d01eaccdc287a8b94f552c37b3c5251789047ecba9d4873a4589a0f2908c
+
+Original v2.2 Disc 4 IncludeHeld delta:
+  File: FF8_Disc4_CSR_1.69a_OriginalCSR_IncludeHeld.ff8delta
+  SHA-256: 9a5d02d9fad1c2c8f587f8290bbfdfe4b9cd8e597c4f8bff688974cf70d3ccd0
+  Source SHA-256: 141038cd43f795755ab390af72821b153412c4f8d7a72e92942400046f083eaa
+  Target SHA-256: 0763d01eaccdc287a8b94f552c37b3c5251789047ecba9d4873a4589a0f2908c
+  Held fields included: True
+  JSM replacements: 45
+  MSD replacements: 4
+  Disc 4 fields present and included: cwwood1, cwwood3, cwwood4, rgcock3
+
+Result: supplied final Disc 4 BIN SHA-256 equals the original v2.2 IncludeHeld
+delta's output SHA-256 exactly. Therefore Disc 4 is paired with original CSR
+v1.0.1 payload only; reconciled v1.1.0 is not applied to Disc 4. The original
+payload manifest retains its historical seven-field exception metadata, but
+the IncludeHeld delta applies all four of those held payloads present on Disc 4.
+
+DISC 1–3 FINAL TARGETS
+----------------------
+Disc 1: target SHA-256 ee7cce35fbe957cd442280360d0e4b61986354501a71c3b3ceec61ac2196fbf2 | 1961 changed sectors (reported build record).
+Disc 2: target SHA-256 ff35e70915ef384d769d90f31af237b8eb731a362ea6f3a58c486e9b510e9c0e | 3118 changed sectors (reported build record).
+Disc 3: target SHA-256 9bee11ec4a6a92bd99b740cc737833caba78185820f6d05c44052b48fad0c105 | 3634 changed sectors (reported build record).
+
+PATCHER PROFILE ROUTING
+-----------------------
+Disc 1 -> v1.1.0 reconciled final-disc payload + Disc 1 final delta
+Disc 2 -> v1.1.0 reconciled final-disc payload + Disc 2 final delta
+Disc 3 -> v1.1.0 reconciled final-disc payload + Disc 3 final delta
+Disc 4 -> original v1.0.1 CSR payload + original IncludeHeld Disc 4 delta
+The GUI verifies each archive's SHA-256 and every manifest payload entry,
+then verifies that the selected delta embeds the matching payload archive hash.
+
+TESTING LIMITATIONS
+-------------------
+- Disc 1–3 deltas were previously self-applied to copies of the supplied final
+  targets; their SHA-256 outputs matched exactly.
+- Disc 4 target identity was confirmed by extracting the newly supplied full
+  7z archive and comparing the resulting BIN SHA-256 to the original delta
+  output SHA-256.
+- Original retail source BINs were not supplied, so actual retail-source
+  application was not run here. The GUI enforces the embedded source hash.
+- No emulator boot/gameplay validation was performed.

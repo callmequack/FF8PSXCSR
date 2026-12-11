@@ -1,0 +1,10 @@
+WINDOWS EXECUTABLE VERSION RESOURCE
+===================================
+CompanyName: FF8 Community
+ProductName: FF8 CSR Patcher
+FileVersion: 1.0
+ProductVersion: 1.0
+OriginalFilename: FF8_CSR_1.69a_FinalDisc_Patcher.exe
+
+The PyInstaller spec applies version_info.txt to the PE executable.
+These fields are descriptive metadata only, not a digital signature.

@@ -1,0 +1,62 @@
+FF8 CSR PATCHER — WINDOWS ONEDIR BUILD GUIDE
+Application metadata: FF8 Community / Version 1.0
+Patcher logic and payload profiles: v3.1 four-disc release
+=========================================================
+
+WHAT THIS BUILDS
+----------------
+A portable Windows x64 application that runs without Python on end-user
+computers. The output is a folder plus a ZIP archive. This is intentionally
+not a single-file/self-extracting EXE.
+
+BUILD REQUIREMENTS (RELEASE MAINTAINER ONLY)
+--------------------------------------------
+- Windows 10 or Windows 11, 64-bit.
+- 64-bit Python 3.10 or later, installed with Tcl/Tk.
+- Internet access for the first build to download PyInstaller.
+
+END USERS DO NOT NEED PYTHON.
+
+BUILD STEPS
+-----------
+1. Extract the entire build-kit ZIP to a writable Windows folder.
+2. Double-click Build_Windows_OneDir.bat.
+3. The script creates an isolated .build-venv and installs PyInstaller 6.x.
+4. PyInstaller builds the application in OneDir mode with UPX disabled.
+5. The script copies the user guide and security notes into the app folder,
+   computes SHA-256 checksums, and creates:
+   dist\FF8_CSR_Patcher_v1.0_Windows_x64.zip
+
+DISTRIBUTION
+------------
+Distribute the ZIP. End users extract it and run:
+FF8_CSR_1.69a_FinalDisc_Patcher\FF8_CSR_1.69a_FinalDisc_Patcher.exe
+
+The EXE must remain beside the _internal folder. Do not distribute or launch
+the EXE by itself.
+
+PACKAGING AND METADATA
+----------------------
+- PyInstaller OneDir mode.
+- UPX disabled via the spec and --noupx option.
+- Windowed application; no console window.
+- CompanyName: FF8 Community.
+- FileVersion and ProductVersion: 1.0.
+- The six payload/delta data files are included in the application folder.
+- The application uses its existing source-image and output SHA-256 checks.
+- No code-signing identity is configured. Add a valid Authenticode signature
+  only if the publisher has a legitimate certificate.
+
+SECURITY NOTES
+--------------
+OneDir avoids the OneFile self-extraction step and makes runtime files
+inspectable. It may reduce some packer/self-extraction heuristics, but cannot
+guarantee clean antivirus results. A different layout also means a different
+set of file hashes. Scan the newly built release and review the vendor results.
+
+The CompanyName field is editable metadata, not proof of identity. An
+Authenticode signature is required for cryptographic publisher verification.
+
+If any vendor continues to flag the new build, submit the exact final file to
+that vendor for review. Do not obfuscate, pack, or alter the application to
+bypass antivirus products.
