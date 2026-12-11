@@ -1,0 +1,97 @@
+# FF8 PSX CSR
+
+Patcher and Port for Final Fantasy 8 images, specifically for Emulator.
+
+Cutscene Remover mod for the Final Fantasy VIII .bins. The mod was made specifically for speedrun.
+
+Original version from PC ported into PSX.
+
+**This modification doesn't provide game files, users should provide their own.**
+
+Special Thanks to [Seifer, Original creator of the entire CSR PC ver.](https://github.com/Dzoiver/FF8CSR)
+
+HUGE Thanks to [myst6re, For the Deling application.](https://github.com/myst6re/deling)
+
+# Download:
+
+Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases/tag/1.0)
+
+[Google Drive Folder](https://drive.google.com/drive/folders/1T6ugNATS11JWN97KSEYpDnPfKzHH_z2U?usp=sharing)
+
+# Installation:
+
+- Unpack the Patcher 
+- Select your unmodified game Disk 
+- Patcher automatically applies correct payload
+- Select Output direction for the new modified version  
+- Press Apply Patch
+
+**Aware! There is no way to revert the patching, do the patching in a copy of your original game files and always keep Back-ups!**
+
+---
+# Differences vs PC:
+
+- Softlock fixed in bgmon_5: **mapjump 248>247**
+  - bgsecr1 now shows up for 1 or 2 seconds, proceeds as normal to bgsecr2
+
+
+- Softlock fixed in glclub1: Restored original "sitdown" script
+  - Field music sequence plays as intended
+  - Manually edited sequence to resemble CSR
+
+
+- Softlock fixed in bchtl1a: Restored original director script
+  - Manually adjusted textboxes and animations
+  - Big discrepancy versus PC, Editable in the future
+
+
+- Eyes on Me Skip in glcock1 / glcock3 : Text box not visible
+  - Added black **fcolsub** to remove Black screen
+  - Not original intended behaviour, doesn't impact gameplay
+
+
+- *Conditional* Softlock when bringing Irvine into Space
+  - Added **throughon** script to Irvine
+  - Behaviour to investigate:
+    - **gotopod** script is present but Irvine doesn't move, Ellone runs into him but animation cannot finish
+
+# Testing
+
+- I tested in DuckStation 0.1-6915-g5a185654 (Personally 0 crashes)
+  - Async Readahead: 8 sectors
+  - Read Speedup: 3x (6x speed)
+  - Seek Speedup: Infinite/Instantaneous
+
+**Be wary of potential crashes in other Emulator versions**
+
+More research to be conducted in order to address more stable Emulator software or Version / Patching if the issue lays there.
+
+---
+# How does it work?
+
+I heavily used ChatGPT for the mass reading and validating of files/scripts/SHAs
+
+- Opens game.bin
+- Opens imgdiscX.bin
+- Opens and unpacks FIELD.bin
+- Locates all sectors corresponding to CSR 
+- Keeps original script naming convention true to PSX 
+- Transplants the entire CSR mod into .msd .lzk .lzs .dat files (Payload)
+- Patcher logic, analysis and validation
+
+**ALL of the changes done in order to make the mod fully playable from START to END have been done by me, AI assisted me in learning and reduced the workload for the fields outside of my current capabilities**
+
+---
+
+# Credits:
+
+**GIGA SPECIAL SHOUTOUT To:** 
+- **Jackcappe**, for believing in me so much, more than myself, and testing
+- **MikeDoesAudio**, for being so willing to help even with limited time
+- **Meteor62**, for testing and helping
+
+I want to thanks again **Seifer and myst6re**, without their work, this couldn't have been possible!
+
+Thanks to every passionate fan that dedicated their time for any resources regarding modding!
+
+
