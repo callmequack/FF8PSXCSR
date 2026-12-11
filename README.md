@@ -20,9 +20,8 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 
 # Installation:
 
-- Unpack the Patcher 
+- Download the .exe and run
 - Select your unmodified game Disk 
-- Patcher automatically applies correct payload
 - Select Output direction for the new modified version  
 - Press Apply Patch
 
