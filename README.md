@@ -31,26 +31,26 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 ---
 # Differences vs PC:
 
-- Softlock fixed in bgmon_5: **mapjump 248>247**
+- Softlock fixed in bgmon_5 (Squall and Quistis Secret Area Visit): **mapjump 248>247**
   - bgsecr1 now shows up for 1 or 2 seconds, proceeds as normal to bgsecr2
 
 
-- Softlock fixed in glclub1: Restored original "sitdown" script
+- Softlock fixed in glclub1 (Laguna Dream 1 Hotel conversation Laguna/Kiros/Ward): Restored original "sitdown" script
   - Field music sequence plays as intended
   - Manually edited sequence to resemble CSR
 
 
-- Softlock fixed in bchtl1a: Restored original director script
+- Softlock fixed in bchtl1a (After Fujin and Raijin Fight inside Hotel): Restored original director script
   - Manually adjusted textboxes and animations
   - Big discrepancy versus PC, Editable in the future
 
 
-- Eyes on Me Skip in glcock1 / glcock3 : Text box not visible
+- No Softlock: Eyes on Me Skip in glcock1 / glcock3: Text box not visible
   - Added black **fcolsub** to remove Black screen
   - Not original intended behaviour, doesn't impact gameplay
 
 
-- *Conditional* Softlock when bringing Irvine into Space
+- *Conditional* Softlock when bringing Irvine into Space sscont1
   - Added **throughon** script to Irvine
   - Behaviour to investigate:
     - **gotopod** script is present but Irvine doesn't move, Ellone runs into him but animation cannot finish
