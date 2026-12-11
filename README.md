@@ -58,6 +58,14 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 
 # Testing
 
+- Confirmed working:
+    - Card Tracking and Manipulation
+        - Early Quistis Turbo Insta Mash
+    - Caraway Code Pole Counting
+        - Hard Reset yields code 052
+    - Anacoundeur, Rinoa Naming and Cid Skip
+    - Final Party Manipulation
+
 - I tested in DuckStation 0.1-6915-g5a185654 (Personally 0 crashes)
   - Execution mode: Recompiler (Fastest)
   - Async Readahead: 8 sectors
