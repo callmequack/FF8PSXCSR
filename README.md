@@ -71,6 +71,11 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 
 **Be wary of potential crashes in other Emulator versions**
 
+- If Crashes happen, try these settings:
+    - Change Read Speedup to 2x
+    - Seek Speedup to Normal
+    - Renderer: D3D13 or Vulan
+
 More research to be conducted in order to address more stable Emulator software or Version / Patching if the issue lays there.
 
 ---
