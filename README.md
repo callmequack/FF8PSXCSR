@@ -102,4 +102,10 @@ I want to thanks again **Seifer and myst6re**, without their work, this couldn't
 
 Thanks to every passionate fan that dedicated their time for any resources regarding modding!
 
+# VirusTotal Report:
+
+
+https://www.virustotal.com/gui/file/b0f8765329ad8ed38cbd5d03a5250468b44efbcf36c4af28b03d9aafe591cc78/detection
+
+
 
