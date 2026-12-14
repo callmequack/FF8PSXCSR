@@ -1,3 +1,5 @@
+![Banner](Thebois.png)
+---
 # FF8 PSX CSR (NTSC-U)
 
 Patcher and Port for Final Fantasy 8 images, specifically for Emulator.
