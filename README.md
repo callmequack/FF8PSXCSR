@@ -31,6 +31,12 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 ---
 # Differences vs PC:
 
+1.1
+- Instability issue fixed after Train Heist Minigame in Timber caused unexpected crashes.
+  - Restored original fields: ```tilink1 | tilink 2 | tiyane 1 | tiyane 2 | tiyane 3```
+  - This original sequence is going to be kept intentionally due to Q+Z routing taking profit for steps/seed paycheck. (Until further revision)
+---
+1.0:
 - Softlock fixed in bgmon_5 (Squall and Quistis Secret Area Visit): **mapjump 248>247**
   - bgsecr1 now shows up for 1 or 2 seconds, proceeds as normal to bgsecr2
 
@@ -54,13 +60,7 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 - *Conditional* Softlock when bringing Irvine into Space sscont1
   - Added **throughon** script to Irvine
   - Behaviour to investigate:
-    - **gotopod** script is present but Irvine doesn't move, Ellone runs into him but animation cannot finish
-
-1.1
-- Instability issue fixed after Train Heist Minigame in Timber caused unexpected crashes.
-  - Restored original fields: ```tilink1 | tilink 2 | tiyane 1 | tiyane 2 | tiyane 3```
-  - This original sequence is going to be kept intentionally due to Q+Z routing taking profit for steps/seed paycheck. (Until further revision)
- 
+    - **gotopod** script is present but Irvine doesn't move, Ellone runs into him but animation cannot finish 
   
 # Testing
 
