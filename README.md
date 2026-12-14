@@ -26,6 +26,7 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 - Select Output direction for the new modified version  
 - Press Apply Patch
 
+**By default, the application will never write the SOURCE BIN and will output a new file instead of editing**
 **Aware! There is no way to revert the patching, do the patching in a copy of your original game files and always keep Back-ups!**
 
 ---
