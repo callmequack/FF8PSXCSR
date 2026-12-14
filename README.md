@@ -56,6 +56,12 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
   - Behaviour to investigate:
     - **gotopod** script is present but Irvine doesn't move, Ellone runs into him but animation cannot finish
 
+1.1
+- Instability issue fixed after Train Heist Minigame in Timber caused unexpected crashes.
+  - Restored original fields: ```tilink1 | tilink 2 | tiyane 1 | tiyane 2 | tiyane 3```
+  - This original sequence is going to be kept intentionally due to Q+Z routing taking profit for steps/seed paycheck. (Until further revision)
+ 
+  
 # Testing
 
 - Confirmed working:
