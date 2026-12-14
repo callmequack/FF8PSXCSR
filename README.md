@@ -1,4 +1,4 @@
-![Banner_thebois](Thebois.png)
+![Banner_thebois](Thebois_banner.png)
 ---
 # FF8 PSX CSR (NTSC-U)
 
