@@ -14,7 +14,7 @@ HUGE Thanks to [myst6re, For the Deling application.](https://github.com/myst6re
 
 # Download:
 
-Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases/tag/1.0)
+Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases)
 
 [Google Drive Folder](https://drive.google.com/drive/folders/1T6ugNATS11JWN97KSEYpDnPfKzHH_z2U?usp=sharing)
 
