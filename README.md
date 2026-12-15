@@ -31,6 +31,8 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 **By default, the application will never write the SOURCE BIN and will output a new file instead of editing**
 **Aware! There is no way to revert the patching, do the patching in a copy of your original game files and always keep Back-ups!**
 
+**KNOWN CRASH IN THE CSR BREAK AFTER OILBOYLES IF YOU CHANGE MUSIC!! AVOID USING FOR NOW UNTIL 1.3**
+
 ---
 # Differences vs PC:
 
