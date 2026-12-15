@@ -34,6 +34,17 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 ---
 # Differences vs PC:
 
+1.2
+- Instability issue fixed in Disc 2 (Taking elevator to MD Level for first time)
+  - No gameplay changes
+
+- Instability issues fixed in Disc 1 (Very start of the game until leaving Balamb Garden)
+  - No gameplay changes
+ 
+- Revisited Fujin Raijin Sequence (bchtl1a), forgot a sequence before 2nd fight causing 20 seconds of Black screen
+  - 2nd Fight starts instantly now
+ 
+---  
 1.1
 - Instability issue fixed after Train Heist Minigame in Timber caused unexpected crashes.
   - Restored original fields: ```tilink1 | tilink 2 | tiyane 1 | tiyane 2 | tiyane 3```
