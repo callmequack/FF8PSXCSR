@@ -34,6 +34,12 @@ Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases
 
 ---
 # Differences vs PC:
+
+1.4
+- Fixed a FMV that would sometimes play but sometimes not (Missile base after BGH)
+
+- Fixed Patcher not restoring 1 FMV in Train Heist sequence ```tilink1```
+---
 1.3
 - Instability issue fixed in Disc 2 that resulted in unexpected crash (Missile base after BGH)
   - No gameplay changes.
