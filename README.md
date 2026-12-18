@@ -14,6 +14,7 @@ Special Thanks to [Seifer, Original creator of the entire CSR PC ver.](https://g
 
 HUGE Thanks to [myst6re, For the Deling application.](https://github.com/myst6re/deling)
 
+[FF8 PSX Q+Z Notes](https://docs.google.com/document/d/1i9HAA_24UVaiQhkO9J2IkjqGL0SfoMgVf9S2M_gkY3M/edit?usp=sharing)
 # Download:
 
 Latest Github [Stable release](https://github.com/callmequack/FF8PSXCSR/releases)
